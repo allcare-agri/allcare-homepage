@@ -151,6 +151,47 @@ header .bar{display:flex;align-items:center;justify-content:space-between;gap:16
 </div>
 </section>
 
+<!-- 첫 화면 배너 -->
+<style>
+.hb{padding:56px 0 0}
+.hb .frame{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 2px 6px rgba(22,48,31,.06),0 18px 40px rgba(22,48,31,.12)}
+.hb .track{display:flex;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.hb .sl{flex:0 0 100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:24px;min-height:300px;padding:44px 88px 64px;position:relative;overflow:hidden}
+.hb .sl::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.10)}
+.hb .s1{background:linear-gradient(120deg,#f6cf7a,#e9b43c);color:#16301f}
+.hb .s2{background:linear-gradient(120deg,#16301f,#2f6b3a);color:#fff}
+.hb .s3{background:linear-gradient(120deg,#2f6b3a,#4f8f4f);color:#fff}
+.hb .kicker{display:inline-block;font-size:16px;font-weight:900;border-radius:999px;padding:4px 14px;background:rgba(22,48,31,.12)}
+.hb .s2 .kicker,.hb .s3 .kicker{background:rgba(233,180,60,.22);color:#f6cf7a}
+.hb h2{font-size:clamp(28px,3.8vw,42px);margin:14px 0 10px}
+.hb p{margin:0 0 20px;font-size:clamp(17px,1.8vw,20px);opacity:.92;max-width:30em}
+.hb .s1 .btn{background:#16301f;color:#fff}
+.hb .art{display:grid;place-items:center;position:relative;z-index:1}
+.hb .art svg{width:min(220px,100%);height:auto}
+.hb .who{text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:22px 26px}
+.hb .who b{display:block;font-size:30px;font-weight:900}.hb .who small{display:block;color:#f6cf7a;font-weight:900;font-size:17px}
+.hb .ctrl{position:absolute;left:88px;bottom:20px;display:flex;align-items:center;gap:10px;z-index:2}
+.hb .dot{width:12px;height:12px;border-radius:999px;border:0;padding:0;background:rgba(0,0,0,.25);cursor:pointer;transition:width .3s,background .3s}
+.hb .dot[aria-current=true]{width:34px;background:#16301f}
+.hb .dark .dot{background:rgba(255,255,255,.4)}.hb .dark .dot[aria-current=true]{background:#e9b43c}
+.hb .arw{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#16301f;font-size:26px;font-weight:900;cursor:pointer;z-index:2;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.hb .prev{left:12px}.hb .next{right:12px}
+@media(max-width:760px){.hb{padding-top:36px}.hb .sl{grid-template-columns:1fr;padding:32px 24px 64px;min-height:0}.hb .art{display:none}.hb .ctrl{left:24px}.hb .arw{display:none}}
+@media (prefers-reduced-motion:reduce){.hb .track{transition:none}}
+</style>
+<section class="hb" aria-label="올케어 알림 배너"><div class="w"><div class="frame">
+<div class="track" id="hbt">
+<div class="sl s1" role="group" aria-label="1 / 3"><div><span class="kicker">2027년 작업 예약</span><h2>봄 작업, 바쁜 철 전에<br>날짜부터 잡아 두세요</h2><p>벼 파종 · 논둑 보강 · 로터리. 예약 달력에서 날짜를 고르시면 올케어 프로모션 가격으로 안내해 드립니다.</p><a class="btn" href="#request">예약 달력 보기</a><a class="btn o" href="#price">작업 단가표</a></div>
+<div class="art"><svg viewBox="0 0 200 160" aria-hidden="true"><rect x="20" y="40" width="160" height="104" rx="16" fill="#fff" opacity=".9"/><rect x="20" y="40" width="160" height="28" rx="14" fill="#16301f"/><g fill="#e9b43c"><circle cx="56" cy="40" r="7"/><circle cx="144" cy="40" r="7"/></g><g fill="#f3e3b0"><rect x="36" y="80" width="22" height="18" rx="4"/><rect x="66" y="80" width="22" height="18" rx="4"/><rect x="126" y="80" width="22" height="18" rx="4"/><rect x="36" y="108" width="22" height="18" rx="4"/><rect x="66" y="108" width="22" height="18" rx="4"/><rect x="96" y="108" width="22" height="18" rx="4"/></g><rect x="96" y="80" width="22" height="18" rx="4" fill="#2f6b3a"/><path d="M101 89l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div></div>
+<div class="sl s2 dark" role="group" aria-label="2 / 3"><div><span class="kicker">현장 책임 운영</span><h2>현장은 총괄이사가<br>직접 챙깁니다</h2><p>작업 전 논 상태와 들어가는 길을 확인하고, 작업 방법과 금액을 먼저 말씀드립니다. 작업이 끝나면 결과까지 확인합니다.</p><a class="btn" href="#org">조직도 보기</a><a class="btn o" href="#greeting">인사말</a></div>
+<div class="art"><div class="who"><small>현장 총괄이사</small><b>윤창근</b><span style="opacity:.85">파종부터 건조까지 현장 작업 총괄</span></div></div></div>
+<div class="sl s3 dark" role="group" aria-label="3 / 3"><div><span class="kicker" id="hbk">이번 주 지원사업 소식</span><h2 id="hbh">받을 수 있는 지원금,<br>놓치지 마세요</h2><p id="hbp">충북·청주 농가가 받을 수 있는 지원사업과 신청 일정을 매주 정리해 드립니다.</p><a class="btn" href="#support">지원사업 소식 보기</a></div>
+<div class="art"><svg viewBox="0 0 200 160" aria-hidden="true"><rect x="50" y="20" width="100" height="126" rx="12" fill="#fff" opacity=".92"/><rect x="66" y="40" width="68" height="8" rx="4" fill="#2f6b3a"/><g fill="#d9d4c3"><rect x="66" y="60" width="68" height="6" rx="3"/><rect x="66" y="74" width="56" height="6" rx="3"/><rect x="66" y="88" width="62" height="6" rx="3"/></g><circle cx="138" cy="118" r="26" fill="#e9b43c"/><text x="138" y="127" text-anchor="middle" font-size="26" font-weight="900" fill="#16301f">₩</text></svg></div></div>
+</div>
+<button class="arw prev" type="button" id="hbprev" aria-label="이전 배너">‹</button><button class="arw next" type="button" id="hbnext" aria-label="다음 배너">›</button>
+<div class="ctrl" id="hbdots"></div>
+</div></div></section>
+
 <section class="intro"><div class="w">
 <h2>고객님의 논도 <em>내 논처럼</em> 짓는 영농조합</h2>
 <p>‘올케어(All Care)’는 고객님이 맡겨 주신 논을 내 논처럼 처음부터 끝까지 돌보겠다는 약속입니다. 내 논이라면 대충 할 수 없듯, 논둑 한 자락, 벼 한 포기까지 내 일처럼 살핍니다. 일손이 부족한 농가, 기계가 없는 농가, 바쁜 철 손이 모자란 농가 누구나 편히 맡기세요.</p>
@@ -391,7 +432,7 @@ footer .info span{display:inline-block;margin-right:16px}
 <div class="top" id="ftop"></div>
 <a class="logo" href="#home" style="margin-bottom:12px"><img src="img/emblem.png" alt="" width="60" height="60" style="background:#fff;border-radius:50%;padding:3px"><span><small>영농조합 올케어</small><b>ALL<em>CARE</em></b></span></a>
 <div class="info">
-<span>상호: 영농조합 올케어</span><span>대표: 이재원</span><span>사업자등록번호: ___-__-_____</span><br>
+<span>상호: 영농조합 올케어</span><span>대표: 이재원</span><span>현장 총괄이사: 윤창근</span><span>사업자등록번호: ___-__-_____</span><br>
 <span>주소: 충청북도 청주시 ____________</span><span>전화: 010-____-____</span><span>이메일: ____________</span><br>
 <span>작업 지역: 청주시 일대</span><span>홈페이지: 올케어.kr · 올케어.com</span><span>인스타그램: <a href="https://www.instagram.com/allcare_agri/">@allcare_agri</a></span>
 </div>
@@ -472,6 +513,7 @@ const SUPPORT={updated:'2026-12-22',items:[
 {t:'기본형 공익직불금',org:'농림축산식품부',when:'매년 3월~5월 신청 (2026년은 3.1~5.31) · 2027년 일정은 발표되면 안내',who:'농업경영체를 등록한 농업인·농업법인',what:'변동이 없는 농가는 스마트폰·ARS로 간편신청. 신규·관외 경작자는 농지가 가장 넓은 읍·면·동 행정복지센터에 방문 신청',url:'https://www.mafra.go.kr/bbs/home/792/595132/download.do',status:'매년 반복'}
 ]};
 /*SUPPORT_END*/
+window.ALLCARE_SUPPORT=SUPPORT;
 /* 메뉴 구조 */
 const G=[
 {t:'회사소개',items:[['about','회사개요'],['greeting','인사말'],['history','연혁'],['vision','미션 & 비전'],['org','조직도'],['location','오시는 길']]},
@@ -498,7 +540,7 @@ const svcPage=(s,i)=>{const p=S[i-1],nx=S[i+1];return `<div class="svc">
 <div class="pn">${p?`<a href="#${p.id}">← ${p.n}</a>`:'<span></span>'}${nx?`<a href="#${nx.id}">${nx.n} →</a>`:'<a href="#price">작업 단가표 →</a>'}</div></div>`};
 const P={
 about:`<div style="display:flex;gap:32px;align-items:center;flex-wrap:wrap"><img src="img/logo.jpg" alt="영농조합 올케어 로고" width="220" style="width:220px;height:auto;border-radius:18px;border:1px solid var(--line);background:#fff"><p class="lead" style="flex:1 1 280px">영농조합 올케어는 청주시 일대에서 논농사 기계 작업을 대신해 드리는 영농조합입니다.</p></div>
-<table class="kv" style="margin-top:28px"><tr><th>상호</th><td>영농조합 올케어</td></tr><tr><th>대표</th><td>이재원</td></tr><tr><th>주요 사업</th><td>논농사 작업 대행 — 벼 파종, 논둑 보강, 로터리, 드론 방제, 벼 베기, 건조</td></tr><tr><th>작업 지역</th><td>충청북도 청주시 일대 (인근 지역 협의)</td></tr><tr><th>사업자등록번호</th><td>___-__-_____</td></tr><tr><th>연락처</th><td>010-____-____</td></tr></table>`,
+<table class="kv" style="margin-top:28px"><tr><th>상호</th><td>영농조합 올케어</td></tr><tr><th>대표</th><td>이재원</td></tr><tr><th>현장 총괄이사</th><td>윤창근</td></tr><tr><th>주요 사업</th><td>논농사 작업 대행 — 벼 파종, 논둑 보강, 로터리, 드론 방제, 벼 베기, 건조</td></tr><tr><th>작업 지역</th><td>충청북도 청주시 일대 (인근 지역 협의)</td></tr><tr><th>사업자등록번호</th><td>___-__-_____</td></tr><tr><th>연락처</th><td>010-____-____</td></tr></table>`,
 greeting:`<div class="greet"><div class="q">고객님의 논을<br><em>내 논처럼</em>,<br>고객님을<br><em>내 가족처럼</em><br>챙기겠습니다.</div>
 <div><p>안녕하십니까. 영농조합 올케어 대표 이재원입니다.</p>
 <p>농촌에는 일할 사람이 줄고, 농기계는 비싸 작은 농가일수록 제때 작업하기가 점점 어려워지고 있습니다. 올케어는 이런 농가의 일손이 되고자 시작했습니다.</p>
@@ -526,9 +568,9 @@ history:`<ul class="tl">
 vision:`<p class="lead">‘올케어(All Care)’ — 고객님의 논도 내 논처럼, 한 배미도 빠짐없이 돌봅니다.</p>
 <div class="vm"><div><em>내 논처럼</em><p>내 논이라면 하지 않을 일은 고객님의 논에도 하지 않고, 내 논이라면 꼭 할 일은 빠뜨리지 않습니다.</p></div><div><em>제때</em><p>내 농사처럼 시기를 놓치지 않도록 약속한 날짜를 지킵니다.</p></div><div><em>정직</em><p>작업 전 금액을 먼저 알리고, 끝나면 결과를 보여 드립니다.</p></div></div>
 <h2 style="margin-top:48px">비전</h2><p class="lead" style="margin-top:12px">청주 들녘의 논농사를 가장 잘 아는 작업 대행 영농조합으로 자리 잡아, 농사짓는 분들이 걱정 없이 한 해를 보내도록 돕겠습니다.</p>`,
-org:`<div class="org"><div class="n">대표<small>이재원</small></div><div class="v"></div>
+org:`<div class="org"><div class="n">대표<small>이재원</small></div><div class="v"></div><div class="n" style="background:var(--gold);color:#16301f">현장 총괄이사<small>윤창근</small></div><div class="v"></div>
 <div class="row"><div class="n">기계 작업<small>파종 · 논둑 · 로터리 · 벼 베기</small></div><div class="n">드론 방제<small>병해충 방제</small></div><div class="n">건조 · 관리<small>건조 · 상담 · 정산</small></div></div></div>
-<p class="note" style="text-align:center;margin-top:20px">작업 분야별 예시 조직도입니다. 조합원과 담당자가 정해지면 이름을 넣어 바꿉니다.</p>`,
+<p class="note" style="text-align:center;margin-top:20px">현장 작업은 윤창근 현장 총괄이사가 총괄합니다. 분야별 담당자가 정해지면 이름을 넣어 바꿉니다.</p>`,
 location:`<table class="kv"><tr><th>주소</th><td>충청북도 청주시 ____________</td></tr><tr><th>작업 지역</th><td>청주시 일대 (인근 지역 협의)</td></tr><tr><th>연락처</th><td>010-____-____</td></tr></table>
 <p style="margin-top:24px"><a class="btn g" href="https://map.naver.com/p/search/%EC%B2%AD%EC%A3%BC%EC%8B%9C">네이버 지도에서 청주시 보기</a></p>
 <p class="note">주소가 정해지면 지도 링크를 정확한 주소로 바꿉니다.</p>`,
@@ -741,6 +783,25 @@ if(!reduce&&'IntersectionObserver' in window){
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  const mark=()=>document.querySelectorAll('.intro .w>h2,.vow>div,.split .tx,.biz .cards>a,.newsrow .panel,.igb a,#content>*').forEach((el,i)=>{if(el.dataset.rv)return;el.dataset.rv=1;if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');el.style.transitionDelay=(i%6)*60+'ms';io.observe(el)});
  mark();addEventListener('hashchange',()=>setTimeout(mark,30));
+}
+}
+</script>
+<script>
+{
+const t=document.getElementById('hbt');
+if(t){
+ const n=t.children.length,dots=document.getElementById('hbdots'),frame=t.parentNode;let i=0,timer=null;
+ const S=window.ALLCARE_SUPPORT;
+ if(S&&S.items&&S.items.length){const it=S.items[0];document.getElementById('hbk').textContent='이번 주 지원사업 소식 · '+(it.status||'');document.getElementById('hbh').textContent=it.t;document.getElementById('hbp').textContent=String(it.when||'').split(' · ').slice(0,2).join(' · ');}
+ for(let k=0;k<n;k++){const b=document.createElement('button');b.type='button';b.className='dot';b.setAttribute('aria-label',(k+1)+'번째 배너');b.onclick=()=>{go(k);restart()};dots.appendChild(b)}
+ const go=k=>{i=(k+n)%n;t.style.transform='translateX(-'+(i*100)+'%)';[...dots.children].forEach((d,j)=>d.setAttribute('aria-current',j===i));dots.classList.toggle('dark',t.children[i].classList.contains('dark'));[...t.children].forEach((s,j)=>{s.setAttribute('aria-hidden',j!==i);s.querySelectorAll('a,button').forEach(a=>a.tabIndex=j===i?0:-1)})};
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const restart=()=>{clearInterval(timer);if(!reduce)timer=setInterval(()=>go(i+1),6000)};
+ document.getElementById('hbprev').onclick=()=>{go(i-1);restart()};document.getElementById('hbnext').onclick=()=>{go(i+1);restart()};
+ frame.addEventListener('mouseenter',()=>clearInterval(timer));frame.addEventListener('mouseleave',restart);
+ frame.addEventListener('focusin',()=>clearInterval(timer));
+ let sx=null;frame.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});frame.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));restart()}sx=null});
+ go(0);restart();
 }
 }
 </script>
