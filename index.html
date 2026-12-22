@@ -181,7 +181,7 @@ header .bar{display:flex;align-items:center;justify-content:space-between;gap:16
 </div></section>
 
 <style>.igb{padding:0 0 40px}.igb a{display:flex;align-items:center;gap:24px;flex-wrap:wrap;text-decoration:none;border-radius:24px;padding:28px 32px;color:#fff;background:linear-gradient(100deg,#833ab4,#e1306c 55%,#f77737)}.igb svg{width:64px;height:64px;flex:none}.igb b{display:block;font-size:clamp(24px,3vw,32px);font-weight:900}.igb span{opacity:.95}.igb em{margin-left:auto;font-style:normal;background:#fff;color:#c13584;font-weight:900;border-radius:999px;padding:12px 26px}</style>
-<section style="padding:0 0 16px"><div class="w"><a href="#support" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;text-decoration:none;border-radius:24px;padding:26px 32px;background:var(--green);color:#fff"><span style="font-size:44px">📋</span><div><b style="display:block;font-size:clamp(22px,3vw,30px);font-weight:900">이번 주 농업 지원사업 소식</b><span style="opacity:.9">공익직불금·청년농 지원 등 받을 수 있는 제도를 매주 정리해 드려요</span></div><em style="margin-left:auto;font-style:normal;background:var(--gold);color:#16301f;font-weight:900;border-radius:999px;padding:12px 26px">확인하기 →</em></a></div></section>
+<section style="padding:0 0 16px"><div class="w"><a href="#support" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;text-decoration:none;border-radius:24px;padding:26px 32px;background:var(--green);color:#fff"><span style="font-size:44px">📋</span><div><b style="display:block;font-size:clamp(22px,3vw,30px);font-weight:900">이번 주 농업 지원사업 소식</b><span style="opacity:.9">충북·청주 농가가 받을 수 있는 지원금과 신청 일정을 매주 정리해 드려요</span></div><em style="margin-left:auto;font-style:normal;background:var(--gold);color:#16301f;font-weight:900;border-radius:999px;padding:12px 26px">확인하기 →</em></a></div></section>
 <section class="igb"><div class="w"><a href="https://www.instagram.com/allcare_agri/"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg><div><b>인스타그램 @allcare_agri</b><span>작업 현장 사진과 농사 정보를 올려 드려요</span></div><em>팔로우하기 →</em></a></div></section>
 <section class="newsrow"><div class="w g2">
 <div class="panel"><div class="hd"><h3>공지사항</h3><a href="#notice">더보기 +</a></div><ul class="plist" id="homenews"></ul></div>
@@ -464,12 +464,12 @@ const FAQ=[
 ['정부 지원금도 알려 주나요?','네. 공익직불금, 전략작물직불금, 시·군의 드론 방제비·농작업 대행 지원처럼 받으실 수 있는 제도가 있는지 함께 알아보고, 신청 시기와 필요한 서류를 알려 드립니다. 실제 지급 여부는 각 기관의 기준에 따라 정해집니다.']];
 
 /*SUPPORT_START*/
-const SUPPORT={updated:'2026-12-21',items:[
-{t:'2027년 벼 정부보급종 종자 신청',org:'국립종자원',when:'추가 신청 2027.1.4 ~ 1.29 (남은 품종만, 시·도 구분 없이) · 종자는 1.11~3.31 지역농협에서 공급',who:'2027년 봄 벼를 심는 농업인',what:'23개 품종 약 1만 8천 톤 공급. 지역 RPC·농협 수매 품종을 먼저 확인하고 농업기술센터나 읍·면·동에 신청',url:'https://www.mafra.go.kr/bbs/home/792/582332/artclView.do',status:'접수 중'},
-{t:'2027년 공동영농 확산지원 사업자 모집',org:'농림축산식품부',when:'접수 2026.12.31 ~ 2027.1.14 (시·군·구에 신청) · 3월경 최종 선정',who:'공동영농 면적 50ha 이상(지역특화형 20ha) 영농조합법인·농업회사법인',what:'개소당 최대 30억 원(국비 50%, 지방비 40%, 자부담 10%), 30개소 내외 선정',url:'https://www.mafra.go.kr/bbs/home/791/612132/download.do',status:'접수 예정'},
-{t:'기본형 공익직불금',org:'농림축산식품부',when:'매년 3월~5월 신청 (2026년은 3.1~5.31) · 2027년 일정은 발표되면 안내',who:'농업경영체를 등록한 농업인·농업법인',what:'변동이 없는 농가는 스마트폰·ARS로 간편신청, 신규·관외 경작자는 읍·면·동 방문 신청',url:'https://www.mafra.go.kr/bbs/home/792/595132/download.do',status:'매년 반복'},
-{t:'전략작물직불금',org:'농림축산식품부',when:'2026년 하계 작물 2.23~5.29 신청 · 2027년 공고는 나오면 안내',who:'논에 벼 대신 가루쌀·콩 등을 심는 농가',what:'2026년 기준 가루쌀·두류 ha당 200만 원 등 작물별 지급',url:'https://www.mafra.go.kr/bbs/home/791/595036/download.do',status:'공고 대기'},
-{t:'청년농업인 영농정착지원',org:'농림축산식품부',when:'매년 가을~겨울에 모집 (2026년 사업은 2025.11.5~12.11) · 2027년 모집은 공고 확인 필요',who:'만 18~40세 미만, 독립 영농 3년 이하 청년농',what:'최장 3년간 월 최대 110만 원 정착지원금 + 후계농자금 등 연계 지원. 2027년부터 본인 명의 사업자 등록 허용 범위 확대 추진',url:'https://www.mafra.go.kr/bbs/home/792/579296/artclView.do',status:'공고 대기'}
+const SUPPORT={updated:'2026-12-22',items:[
+{t:'청주시 벼 재배 영농자재 지원',org:'청주시',when:'매년 12월~1월 신청 (2026년 사업은 2025.12~2026.1 신청, 3~4월 공급) · 2027년 일정은 읍·면·동 행정복지센터에 확인',who:'청주시에 살며 벼를 1,000㎡ 이상 재배하는 농업인',what:'못자리 상토(일반쌀 ha당 27포, 가루쌀 40포), 맞춤형·완효성 비료(친환경 농가는 유기질 비료), 규산질 비료(읍·면·동별 3년 주기), 벼 종자·육묘상 처리제·병해충 방제 농약 쿠폰',url:'https://www.cheongju.go.kr/jiksok/selectBbsNttView.do?key=6045&bbsNo=40&nttNo=255429',status:'신청 시기'},
+{t:'2027년 벼 정부보급종 종자 추가 신청',org:'국립종자원',when:'1차 신청 마감(2026.12.18) · 추가 신청 2027.1.4 ~ 1.29 (남은 품종만, 선착순, 조기 마감 가능) · 종자는 1.11~3.31 지역농협에서 공급',who:'2027년 봄 벼를 심는 청주·충북 농업인',what:'23개 품종 약 1만 8천 톤 공급. 지역 RPC·농협 수매 품종을 먼저 확인하고, 남은 품종은 보급종 콜센터(1533-8482)나 국립종자원 누리집에서 신청',url:'https://www.mafra.go.kr/bbs/home/792/582332/artclView.do',status:'접수 예정'},
+{t:'2027년 공동영농 확산지원 사업자 모집',org:'농림축산식품부 · 청주시 접수',when:'접수 2026.12.31 ~ 2027.1.14 (청주시에 신청) · 3월경 최종 선정',who:'공동영농 면적 50ha 이상(지역특화형 20ha) 영농조합법인·농업회사법인',what:'개소당 최대 30억 원(국비 50%, 지방비 40%, 자부담 10%), 전국 30개소 내외 선정',url:'https://www.mafra.go.kr/bbs/home/791/612132/download.do',status:'접수 예정'},
+{t:'충북 농어업인 공익수당',org:'충청북도 · 청주시',when:'2026년은 5.4 ~ 6.30 신청 · 2027년 일정은 공고가 나오면 안내',who:'신청 직전 1년 이상 충북에 살고, 1년 이상 농업경영체를 등록한 경영주 (농외소득 3,700만 원 이상 등은 제외)',what:'농가당 연 60만 원을 청주페이 카드로 지급. 신분증과 청주페이 카드를 가지고 구청 산업교통과나 읍·면·동 행정복지센터에서 신청',url:'https://www.cheongju.go.kr/jiksok/selectBbsNttView.do?key=6045&bbsNo=40&nttNo=258712',status:'공고 대기'},
+{t:'기본형 공익직불금',org:'농림축산식품부',when:'매년 3월~5월 신청 (2026년은 3.1~5.31) · 2027년 일정은 발표되면 안내',who:'농업경영체를 등록한 농업인·농업법인',what:'변동이 없는 농가는 스마트폰·ARS로 간편신청. 신규·관외 경작자는 농지가 가장 넓은 읍·면·동 행정복지센터에 방문 신청',url:'https://www.mafra.go.kr/bbs/home/792/595132/download.do',status:'매년 반복'}
 ]};
 /*SUPPORT_END*/
 /* 메뉴 구조 */
@@ -536,7 +536,7 @@ price:()=>`<p class="lead">1평(3.3㎡) 기준 참고 단가입니다. 논 상�
 <table class="pt" style="margin-top:24px"><thead><tr><th>작업</th><th>참고 단가</th><th>올케어 프로모션</th><th>근거</th></tr></thead><tbody>${S.map(s=>`<tr><td><b><a href="#${s.id}" style="text-decoration:none">${s.n}</a></b><br><small>${s.when}</small></td><td class="${s.unit||s.per?'v':'t'}">${s.price}</td><td class="v pr"><span class="ptag">프로모션</span><br>${s.promo}</td><td><small>${s.note}</small></td></tr>`).join('')}</tbody></table>
 <p class="note" style="margin-top:14px">참고 단가는 공개된 지역 농협·지자체 사례를 평당으로 환산한 값이며, 전국 공식 평균 단가가 아닙니다. 올케어 프로모션 가격은 올케어에 직접 맡기실 때 적용되는 할인 가격입니다.</p>
 <a class="btn g" href="#request" style="margin-top:12px">예상 금액 계산하기</a>`,
-support:()=>`<p class="lead">고객님께서 받으실 수 있는 농업 지원사업을 올케어가 매주 챙겨 보고 정리해 드립니다. 모르는 부분은 전화 주시면 신청 방법까지 차근차근 알려 드려요.</p><p style="font-weight:900;color:var(--hi)">마지막 확인: ${E(SUPPORT.updated)}</p><div style="display:grid;gap:16px;margin-top:20px">${SUPPORT.items.map(s=>`<div style="background:var(--bg2);border-radius:20px;padding:24px;border-left:8px solid var(--gold)"><span style="display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:2px 14px;font-size:16px;font-weight:700">${E(s.status)}</span><h3 style="margin:10px 0 6px">${E(s.t)}</h3><p style="margin:0 0 4px"><b>일정</b> · ${E(s.when)}</p><p style="margin:0 0 4px"><b>대상</b> · ${E(s.who)}</p><p style="margin:0 0 8px"><b>내용</b> · ${E(s.what)}</p><p class="note" style="margin:0">${E(s.org)}${/^https:\/\//.test(s.url)?` · <a href="${E(s.url)}">공고 원문 보기</a>`:''}</p></div>`).join('')}</div><p class="note" style="margin-top:18px">지원 여부와 금액은 각 기관의 기준과 심사에 따라 정해집니다. 신청 전에 공고 원문이나 읍·면·동 행정복지센터에서 꼭 확인하세요.</p><a class="btn g" href="#contact" style="margin-top:12px">지원사업 문의하기</a>`,
+support:()=>`<p class="lead">충북·청주에서 논농사 짓는 고객님께서 받으실 수 있는 지원사업을 올케어가 매주 챙겨 보고 정리해 드립니다. 모르는 부분은 전화 주시면 신청 방법까지 차근차근 알려 드려요.</p><p style="font-weight:900;color:var(--hi)">마지막 확인: ${E(SUPPORT.updated)}</p><div style="display:grid;gap:16px;margin-top:20px">${SUPPORT.items.map(s=>`<div style="background:var(--bg2);border-radius:20px;padding:24px;border-left:8px solid var(--gold)"><span style="display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:2px 14px;font-size:16px;font-weight:700">${E(s.status)}</span><h3 style="margin:10px 0 6px">${E(s.t)}</h3><p style="margin:0 0 4px"><b>일정</b> · ${E(s.when)}</p><p style="margin:0 0 4px"><b>대상</b> · ${E(s.who)}</p><p style="margin:0 0 8px"><b>내용</b> · ${E(s.what)}</p><p class="note" style="margin:0">${E(s.org)}${/^https:\/\//.test(s.url)?` · <a href="${E(s.url)}">공고 원문 보기</a>`:''}</p></div>`).join('')}</div><p class="note" style="margin-top:18px">지원 여부와 금액은 각 기관의 기준과 심사에 따라 정해집니다. 신청 전에 공고 원문이나 읍·면·동 행정복지센터에서 꼭 확인하세요.</p><a class="btn g" href="#contact" style="margin-top:12px">지원사업 문의하기</a>`,
 notice:()=>`<table class="blist">${NEWS.map((n,i)=>`<tr data-i="${i}"><td>${NEWS.length-i}</td><td><a href="#notice" data-open="${i}">${n[0]}</a></td><td>${n[2]}</td></tr><tr hidden data-b="${i}"><td colspan="3" class="body">${n[1]}</td></tr>`).join('')}</table>
 <p class="note" style="margin-top:14px">예시 공지입니다. 실제 공지로 바꿔 쓰시면 됩니다.</p>`,
 faq:()=>`<div class="faq">${FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('')}</div>`,
@@ -631,6 +631,117 @@ function go(){
 }
 window.addEventListener('hashchange',go);
 go();
+}
+</script>
+<!-- 디자인 보완 (세련된 마감) -->
+<style id="polish">
+:root{--shadow-s:0 1px 2px rgba(22,48,31,.06),0 4px 14px rgba(22,48,31,.06);--shadow-m:0 2px 6px rgba(22,48,31,.06),0 18px 40px rgba(22,48,31,.10);--ease:cubic-bezier(.2,.7,.2,1);--cream:light-dark(#fbf8ef,#17291d)}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2{letter-spacing:-1px}
+::selection{background:var(--gold);color:#16301f}
+/* 버튼 */
+.btn{transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,48,31,.18)}
+.btn.o:hover{box-shadow:none;background:rgba(22,48,31,.06)}
+/* 맨 위 줄 · 머리글 */
+.util{font-size:16px;letter-spacing:.2px}
+.util .w{min-height:40px}
+.util a{opacity:.85;transition:opacity .2s}.util a:hover{opacity:1;color:var(--gold)}
+.zb{font-size:15px;padding:3px 14px}
+header{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 6px 24px rgba(22,48,31,.08)}
+.gnb>li>a{position:relative}
+@media(min-width:901px){
+ .gnb>li>a::after{content:"";position:absolute;left:18px;right:18px;bottom:16px;height:3px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .3s var(--ease)}
+ .gnb>li:hover>a::after,.gnb>li>a[aria-current]::after{transform:scaleX(1)}
+ .gnb .sub{border-radius:14px;border-top:0;padding:10px;margin-top:-6px;box-shadow:var(--shadow-m)}
+}
+/* 첫 화면 */
+.hero2{min-height:min(84vh,760px)}
+.hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,228,166,.55) 0%,rgba(251,228,166,0) 55%);pointer-events:none}
+.hero2 .w{z-index:1}
+.hero2 .tag{background:rgba(22,48,31,.9);padding:7px 16px 7px 14px;font-size:17px;box-shadow:0 6px 16px rgba(22,48,31,.18)}
+.hero2 .tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#7fd08a;margin-right:10px;vertical-align:2px;box-shadow:0 0 0 4px rgba(127,208,138,.25)}
+.hero2 h1{letter-spacing:-2px;line-height:1.08}
+.hero2 h1 em{color:#fff;text-shadow:0 3px 0 #c2861f,0 10px 30px rgba(194,134,31,.35)}
+.hero2 p{font-size:clamp(18px,2vw,21px);color:#25402c}
+.hero2 .btn{box-shadow:0 10px 24px rgba(22,48,31,.25)}
+.hero2 .btn.o{box-shadow:none;border-color:rgba(22,48,31,.6)}
+/* 큰 제목 위 금색 선 */
+.intro h2::before,.biz>.w>h2::before{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--gold);margin:0 auto 18px}
+.intro{padding:96px 0 88px}
+/* 약속 카드 */
+.vow{counter-reset:v;gap:18px}
+.vow div{counter-increment:v;position:relative;background:var(--card);border:1px solid var(--line);border-top:0;border-radius:22px;padding:30px 26px 28px;box-shadow:var(--shadow-s);transition:transform .3s var(--ease),box-shadow .3s var(--ease);overflow:hidden}
+.vow div::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--gold),#f3d27a)}
+.vow div::after{content:"0" counter(v);position:absolute;right:20px;top:14px;font-weight:900;font-size:44px;line-height:1;color:var(--gold);opacity:.22}
+.vow div:hover{transform:translateY(-4px);box-shadow:var(--shadow-m)}
+.vow small{display:inline-block;background:light-dark(#eef4e6,#24402d);border-radius:999px;padding:2px 12px;font-size:15px}
+/* 좌우 나눔 구역 */
+.split .tx{display:flex;flex-direction:column;justify-content:center}
+.split .tx small{letter-spacing:.5px;display:inline-flex;align-items:center;gap:10px}
+.split .tx small::before{content:"";width:28px;height:2px;background:currentColor}
+.split .tx .btn{align-self:flex-start}
+/* 사업분야 카드 */
+.biz{padding:96px 0}
+.biz .cards{gap:14px}
+.biz .cards a{border-radius:22px;padding:28px 12px 24px;box-shadow:var(--shadow-s);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.biz .cards a:hover{transform:translateY(-6px);box-shadow:var(--shadow-m);border-color:var(--gold)}
+.biz .ic{width:72px;height:72px;transition:background .3s,color .3s}
+.biz .cards a:hover .ic{background:var(--green);color:#fff}
+.biz .cards small{font-size:17px}
+/* 지원사업 · 인스타그램 띠 */
+a[href="#support"][style]{box-shadow:var(--shadow-m);background:linear-gradient(115deg,#1f4a2a,#2f6b3a 60%,#3d7f45)!important;position:relative;overflow:hidden;transition:transform .3s var(--ease)}
+a[href="#support"][style]::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(233,180,60,.14)}
+a[href="#support"][style]:hover,.igb a:hover{transform:translateY(-3px)}
+.igb a{background:var(--deep);box-shadow:var(--shadow-m);transition:transform .3s var(--ease)}
+.igb svg{background:linear-gradient(135deg,#833ab4,#e1306c 55%,#f77737);border-radius:18px;padding:12px}
+.igb em{background:linear-gradient(135deg,#e1306c,#f77737);color:#fff}
+/* 공지 · 전화 상자 */
+.panel{border-radius:22px;box-shadow:var(--shadow-s)}
+.plist li a{transition:color .2s,padding .2s}
+.plist li a:hover{color:var(--green);padding-left:6px}
+.callbox{background:linear-gradient(145deg,#1f4a2a,#2f6b3a);position:relative;overflow:hidden}
+.callbox::after{content:"";position:absolute;right:-40px;bottom:-40px;width:180px;height:180px;border-radius:50%;border:30px solid rgba(233,180,60,.12)}
+.callbox>*{position:relative;z-index:1}
+/* 하위 페이지 머리 */
+.pban{background:radial-gradient(1000px 400px at 85% -10%,rgba(233,180,60,.22),transparent 60%),radial-gradient(700px 300px at -10% 110%,rgba(127,208,138,.14),transparent 60%),var(--deep)}
+.pban .crumb{font-size:16px}
+.tabs{position:sticky;top:72px;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.tabs a{transition:color .2s,border-color .2s}.tabs a:hover{color:var(--ink)}
+/* 표 · 상자 */
+.kv,.pt,.blist{border-radius:4px}
+.kv th{color:var(--soft)}
+.box{border-radius:22px;border:1px solid var(--line)}
+.vm div{border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow-s)}
+.faq details{transition:background .2s}.faq details[open] summary{color:var(--green)}
+.cgrid button{transition:transform .15s,border-color .15s}
+.cgrid button.ok:hover{transform:translateY(-2px);border-color:var(--gold)}
+.calbox{border-width:1px;border-color:var(--line);box-shadow:var(--shadow-s);border-radius:24px}
+/* 지원사업 카드 */
+#content [style*="border-left:8px solid var(--gold)"]{background:var(--card)!important;border:1px solid var(--line);border-left:6px solid var(--gold)!important;box-shadow:var(--shadow-s);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+#content [style*="border-left:8px solid var(--gold)"]:hover{transform:translateY(-3px);box-shadow:var(--shadow-m)}
+/* 바닥글 · 떠 있는 버튼 */
+footer{background:linear-gradient(180deg,#12241a,#0c1811);font-size:17px}
+footer .top a{opacity:.85}footer .top a:hover{opacity:1;color:var(--gold)}
+.fab a{transition:transform .25s var(--ease),box-shadow .25s}
+.fab a:hover{transform:scale(1.07);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+/* 나타나는 효과 */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.tabs{top:72px}.util{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+<script>
+{
+const hd=document.getElementById('hd');
+const onS=()=>hd&&hd.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',onS,{passive:true});onS();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ const mark=()=>document.querySelectorAll('.intro .w>h2,.vow>div,.split .tx,.biz .cards>a,.newsrow .panel,.igb a,#content>*').forEach((el,i)=>{if(el.dataset.rv)return;el.dataset.rv=1;if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add('rv');el.style.transitionDelay=(i%6)*60+'ms';io.observe(el)});
+ mark();addEventListener('hashchange',()=>setTimeout(mark,30));
+}
 }
 </script>
 </body>
